@@ -26,6 +26,7 @@ import {
   LogoutOutlined,
   SettingsOutlined,
   MenuOutlined,
+  TrendingUp,
 } from '@mui/icons-material';
 import { styled } from '@mui/material/styles';
 
@@ -121,9 +122,9 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
 
   const menuItems = [
     { label: 'Overview', icon: <Dashboard sx={{ fontSize: 20 }} />, path: '/' },
+    { label: 'Dashboard', icon: <TrendingUp sx={{ fontSize: 20 }} />, path: '/dashboard' },
     { label: 'New Analysis', icon: <AddCircleOutline sx={{ fontSize: 20 }} />, path: '/analysis' },
     { label: 'History', icon: <History sx={{ fontSize: 20 }} />, path: '/history' },
-    { label: 'Compliance Vault', icon: <Security sx={{ fontSize: 20 }} />, path: '/vault' },
   ];
 
   const handleProfileClick = (event: React.MouseEvent<HTMLElement>) => {
@@ -153,7 +154,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
         </Box>
         <Box>
           <Typography sx={{ fontWeight: 700, fontSize: '15px' }}>
-            DrugGuard
+            DrugDetector
           </Typography>
           <Typography variant="caption" sx={{ opacity: 0.7, display: 'block', fontSize: '12px' }}>
             AI Detection System
@@ -204,18 +205,6 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
           </StyledListItem>
         ))}
       </List>
-
-      <Box sx={{ position: 'absolute', bottom: 0, width: '100%', p: 2, borderTop: '1px solid rgba(255,255,255,0.15)' }}>
-        <Typography variant="caption" sx={{ opacity: 0.5, display: 'block', fontSize: '11px', fontWeight: 600, mb: 1 }}>
-          Status
-        </Typography>
-        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-          <Box sx={{ width: 8, height: 8, bgcolor: '#4caf50', borderRadius: '50%', animation: 'pulse 2s infinite' }} />
-          <Typography variant="caption" sx={{ opacity: 0.8, fontSize: '12px' }}>
-            All systems active
-          </Typography>
-        </Box>
-      </Box>
     </>
   );
 
@@ -261,10 +250,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
               </IconButton>
               <Box>
                 <Typography sx={{ fontSize: '18px', fontWeight: 700, color: '#0d47a1' }}>
-                  DrugGuard
-                </Typography>
-                <Typography sx={{ fontSize: '11px', color: '#999', fontWeight: 500 }}>
-                  AI-Powered Compliance System
+                  DrugDetector
                 </Typography>
               </Box>
             </Box>
@@ -286,7 +272,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
             >
               <Box sx={{ textAlign: 'right', display: { xs: 'none', sm: 'block' } }}>
                 <Typography sx={{ fontSize: '14px', fontWeight: 600, color: '#1a1f35' }}>
-                  Dr. Admin
+                  Admin
                 </Typography>
                 <Typography sx={{ fontSize: '12px', color: '#999' }}>
                   Regulatory Division
@@ -324,18 +310,18 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
                   DA
                 </Avatar>
                 <Box>
-                  <Typography sx={{ fontWeight: 600, fontSize: '14px' }}>Dr. Admin</Typography>
-                  <Typography sx={{ fontSize: '12px', color: '#999' }}>admin@drugguard.io</Typography>
+                  <Typography sx={{ fontWeight: 600, fontSize: '14px' }}>Admin</Typography>
+                  <Typography sx={{ fontSize: '12px', color: '#999' }}>admin@example.io</Typography>
                 </Box>
               </MenuItem>
               <Divider />
               <MenuItem onClick={handleProfileClose} sx={{ fontSize: '14px', gap: 1 }}>
                 <SettingsOutlined sx={{ fontSize: 18, color: '#0d47a1' }} />
-                Settings & Preferences
+                Settings 
               </MenuItem>
               <MenuItem onClick={handleProfileClose} sx={{ fontSize: '14px', gap: 1 }}>
                 <Dashboard sx={{ fontSize: 18, color: '#0d47a1' }} />
-                My Dashboard
+                Information
               </MenuItem>
               <Divider />
               <MenuItem onClick={handleProfileClose} sx={{ fontSize: '14px', gap: 1, color: '#d32f2f' }}>

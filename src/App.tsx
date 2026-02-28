@@ -1,8 +1,8 @@
-import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { ThemeProvider, createTheme, CssBaseline } from '@mui/material';
 import { Layout } from './components/Layout';
 import { Overview } from './pages/Overview';
+import { Dashboard } from './pages/Dashboard';
 import { NewAnalysis } from './pages/NewAnalysis';
 import { History } from './pages/History';
 import { ComplianceVault } from './pages/ComplianceVault';
@@ -44,6 +44,7 @@ function App() {
         <Layout>
           <Routes>
             <Route path="/" element={<Overview />} />
+            <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/analysis" element={<NewAnalysis />} />
             <Route path="/history" element={<History />} />
             <Route path="/vault" element={<ComplianceVault />} />
